@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tuanah252.github.io/pleatwear-guide/sitemap.xml
